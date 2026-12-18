@@ -1,6 +1,25 @@
 {
  "team": 12,
  "model": "float",
+ "info": {
+  "model": "float",
+  "model_type": "float32",
+  "weight_bits": 32,
+  "inputs": 600,
+  "layers": 3,
+  "model_bytes": 162968,
+  "model_ram": 8192,
+  "place": "flash",
+  "kernel": "c",
+  "kernels": "c",
+  "cpu_mhz": 240,
+  "sram_free": 332944,
+  "sram_largest": 270324,
+  "psram_size": 8388608,
+  "psram_free": 8115756,
+  "psram_largest": 7995380,
+  "window": 100
+ },
  "accuracy": {
   "c": 0.925
  },
@@ -1089,5 +1108,56 @@
    1.18146,
    -7.00562
   ]
- ]
+ ],
+ "bench": [
+  {
+   "place": "flash",
+   "kernel": "c",
+   "cold": 0,
+   "avg_us": 7178.32,
+   "min_us": 7158,
+   "max_us": 7197
+  },
+  {
+   "place": "flash",
+   "kernel": "c",
+   "cold": 1,
+   "avg_us": 7185.48,
+   "min_us": 7170,
+   "max_us": 7200
+  },
+  {
+   "place": "sram",
+   "kernel": "c",
+   "cold": 0,
+   "avg_us": 2537.17,
+   "min_us": 2527,
+   "max_us": 2548
+  },
+  {
+   "place": "sram",
+   "kernel": "c",
+   "cold": 1,
+   "avg_us": 2538.68,
+   "min_us": 2529,
+   "max_us": 2549
+  },
+  {
+   "place": "psram",
+   "kernel": "c",
+   "cold": 0,
+   "avg_us": 4479.48,
+   "min_us": 4462,
+   "max_us": 4493
+  },
+  {
+   "place": "psram",
+   "kernel": "c",
+   "cold": 1,
+   "avg_us": 4479.98,
+   "min_us": 4464,
+   "max_us": 4495
+  }
+ ],
+ "place_errors": {}
 }
